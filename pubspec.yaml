@@ -1,0 +1,34 @@
+name: ai_stylish
+description: "A new Flutter project."
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+  flutter_webrtc: ^1.2.0
+
+  # 📸 Tambahan agar kamera berfungsi
+  camera: ^0.11.0+2
+  camera_web: ^0.3.3+4
+  path_provider: ^2.1.4
+  path: ^1.9.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/sample muka.jpeg
+    - assets/logo_main.jpeg
