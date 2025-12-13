@@ -49,7 +49,7 @@ class _LoginPageState extends State<LoginPage> {
       body: SafeArea(
         child: Stack(
           children: [
-            // 🔹 Latar belakang gradasi halus (blur effect style)
+            // 🔹 Latar belakang 
             Container(
               height: 320,
               decoration: BoxDecoration(

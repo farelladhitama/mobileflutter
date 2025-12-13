@@ -171,7 +171,7 @@ class _HomePageState extends State<HomePage>
         children: [
           _buildMainContent(context),
 
-          // 🌈 Chat Window muncul dengan efek animasi
+          //  Chat Window muncul dengan efek animasi
           if (_showChat)
             Positioned(
               bottom: 90,
@@ -182,7 +182,7 @@ class _HomePageState extends State<HomePage>
               ),
             ),
 
-          // 💬 Tombol chatbot mengambang
+          //  Tombol chatbot mengambang
           Positioned(
             bottom: 20,
             right: 20,
@@ -234,7 +234,7 @@ class _HomePageState extends State<HomePage>
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
           children: [
-            // 🌟 Logo efek menyala bundar
+            //  Logo efek menyala bundar
             Container(
               decoration: BoxDecoration(
                 shape: BoxShape.circle,
@@ -365,7 +365,7 @@ class _HomePageState extends State<HomePage>
     );
   }
 
-  // 🌐 Widget jendela chat transparan modern
+  // 🌐 Widget jendela chatbot transparan modern
   Widget _buildChatWindow() {
     return ClipRRect(
       borderRadius: BorderRadius.circular(20),
